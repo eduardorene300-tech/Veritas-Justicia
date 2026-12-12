@@ -1,0 +1,12 @@
+{
+  "name": "veritas-justicia",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Veritas & Justicia — Equipo de especialistas en derecho venezolano",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  }
+}
